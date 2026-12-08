@@ -1,0 +1,8 @@
+{
+  "provider": "local",
+  "model": "qwen3.8-27b",
+  "api_key": "local-token-ignored",
+  "base_url": "http://127.0.0.1:8080/v1",
+  "temperature": 0.1,
+  "max_tokens": 2000
+}

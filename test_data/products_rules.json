@@ -1,0 +1,62 @@
+{
+  "description": "Business rules for hardware product data",
+  "rules": [
+    {
+      "type": "required",
+      "field": "brand",
+      "description": "Brand must be present"
+    },
+    {
+      "type": "required",
+      "field": "title",
+      "description": "Product title must be present"
+    },
+    {
+      "type": "range",
+      "field": "price",
+      "min": 0,
+      "max": 100000,
+      "description": "Price must be between 0 and 100000"
+    },
+    {
+      "type": "regex",
+      "field": "priceCurrency",
+      "pattern": "^[A-Z]{3}$",
+      "description": "Currency must be ISO 4217 (3 uppercase letters)"
+    },
+    {
+      "type": "range",
+      "field": "vram_gb",
+      "min": 0,
+      "max": 128,
+      "description": "VRAM must be between 0 and 128 GB"
+    },
+    {
+      "type": "range",
+      "field": "storage_gb",
+      "min": 1,
+      "max": 10000,
+      "description": "Storage must be between 1 and 10000 GB"
+    },
+    {
+      "type": "range",
+      "field": "read_speed_mb_s",
+      "min": 0,
+      "max": 10000,
+      "description": "Read speed must be between 0 and 10000 MB/s"
+    },
+    {
+      "type": "range",
+      "field": "write_speed_mb_s",
+      "min": 0,
+      "max": 10000,
+      "description": "Write speed must be between 0 and 10000 MB/s"
+    },
+    {
+      "type": "regex",
+      "field": "form_factor",
+      "pattern": "^(2\\.5|3\\.5|mSATA|M\\.2|PCIe|Half.height|Full.height|2,5|3,5)",
+      "description": "Form factor must start with a known value (handles variants like '2.5 Inch', 'M.2 2280', '2,5\"')"
+    }
+  ]
+}
