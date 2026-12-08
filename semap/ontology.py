@@ -1,4 +1,4 @@
-"""Semantic Ontology for the file processor.
+"""Semantic Ontology for Semap.
 
 Defines target fields, their synonyms, semantic descriptions, and validation rules.
 This is the knowledge base that the LLM uses to semantically match source columns
