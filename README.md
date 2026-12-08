@@ -199,11 +199,4 @@ Tested against the [MaDI-Bench](https://github.com/wbsg-uni-mannheim/MaDI-Bench)
 3. **Validation is separate from extraction.** The extraction engine passes values through. The validator flags problems. No silent data transformation.
 4. **Domain ontologies are plain Python.** No OWL, no RDF, no Turtle. Just dataclasses with synonyms and validation rules.
 
-## Roadmap
 
-- [ ] Learning loop: ontology grows with new column headers (LLM-mapped columns become permanent synonyms after validation)
-- [ ] Confidence scores: LLM reports match confidence, low-confidence mappings flagged for human review
-- [ ] Mathematical validation rules: accounting formulas (net_pay = gross_pay - deductions)
-- [ ] Batch processing: process multiple files in parallel
-- [ ] MongoDB integration: read source data directly from MongoDB
-- [ ] More domain ontologies: payroll, healthcare, finance
